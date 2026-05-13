@@ -1,6 +1,6 @@
 # E-Notes
 
-A full-stack AI web application developed with MERN architecture, Natural Language Processing (NLP) models and Human-Computer Interaction principles.
+A full-stack AI web application developed with React and Express, Natural Language Processing (NLP) models and Human-Computer Interaction principles.
 
 
 ## Overview
